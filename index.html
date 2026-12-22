@@ -67,6 +67,10 @@
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:600;font-size:16px;align-self:flex-start}
   .btn:hover{background:var(--saffron);color:var(--cream)}
   .btn svg{width:18px;height:18px}
+  .surum{font-family:'Inter',system-ui,sans-serif;font-variant-numeric:lining-nums;display:inline-block;vertical-align:middle;margin-left:8px;padding:2px 9px;border-radius:999px;background:var(--sand);color:var(--saffron);font-size:13px;font-weight:600;letter-spacing:.3px}
+  .bilgi{display:flex;gap:12px;align-items:flex-start;background:var(--sand);border-left:4px solid var(--saffron);border-radius:10px;padding:14px 18px;margin:0 0 28px;font-size:15px;line-height:1.5}
+  .bilgi svg{flex:none;width:22px;height:22px;color:var(--saffron);margin-top:1px}
+  .indir-not{font-size:13px;color:var(--muted);margin-top:8px}
 
   .note{background:var(--ink);color:var(--cream);border-radius:20px;padding:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
   .note h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:24px;margin:0 0 8px;color:var(--saffron-light)}
@@ -108,6 +112,10 @@
     <div class="wrap">
       <h2>Programlar</h2>
       <p class="lead">İkisi de ücretsiz ve Windows'ta çalışır.</p>
+      <div class="bilgi" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+        <div><strong>Programlar sadece bilgisayara iner.</strong> Windows 10 ya da 11 yüklü bir bilgisayar gerekir. Telefonda, tablette ya da Mac'te çalışmaz. Telefondan bu sayfaya girdiysen, indirmeyi bilgisayarından yap.</div>
+      </div>
 
       <div class="apps">
 
@@ -115,7 +123,7 @@
           <div class="app-head">
             <div class="app-icon"><img src="ikon.png" alt=""></div>
             <div>
-              <h3>Destan Yazıcı</h3>
+              <h3>Destan Yazıcı <span class="surum">v1.0</span></h3>
               <div class="tag">TÜRK DESTANLARI · HECE ÖLÇÜSÜ · KAFİYE</div>
             </div>
           </div>
@@ -130,13 +138,14 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
             İndir
           </a>
+          <div class="indir-not">Sadece Windows bilgisayara iner.</div>
         </article>
 
         <article class="app">
           <div class="app-head">
             <div class="app-icon"><img src="simge.ico" alt=""></div>
             <div>
-              <h3>Arduino Uno</h3>
+              <h3>Arduino Uno <span class="surum">v1.1</span></h3>
               <div class="tag">ARDUINO UNO · HESAP GEREKMEZ</div>
             </div>
           </div>
@@ -152,6 +161,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
             İndir
           </a>
+          <div class="indir-not">Sadece Windows bilgisayara iner.</div>
         </article>
 
       </div>
